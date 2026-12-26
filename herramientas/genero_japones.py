@@ -16,8 +16,8 @@ import collections, os, re, struct, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import msg_y5
 
-EN = r'C:\Mods\yakuza5\trabajo\extraido\wdr_par_en_wdr\wdr_en\msg'
-JA = r'C:\Mods\yakuza5\trabajo\extraido\wdr_ja\wdr_ja\msg'
+EN = r'E:\Mods\yakuza5\trabajo\extraido\wdr_par_en_wdr\wdr_en\msg'
+JA = r'E:\Mods\yakuza5\trabajo\extraido\wdr_ja\wdr_ja\msg'
 ETQ_M = re.compile(r'女|婦|嬢|娘|母|姉|妹|妻|婆|ママ|おばさん|おばちゃん|お姉|少女|ギャル|ホステス|女将|姫|奥さん|おかみ|レディ|マダム')
 ETQ_H = re.compile(r'(?<!彼)男|夫|父|兄|弟|爺|じいさん|じいちゃん|おじさん|おじちゃん|少年|坊|ボーイ|親父|オヤジ|紳士|旦那|息子|青年|おっさん|ジジイ')
 YO_H = re.compile(r'俺|オレ|おれ(?=は|が|の|に|を|も|も|、|！|\s)|僕|ボク|ぼく(?=は|が|の|に|を|も)|わし(?=は|が|の|に|を|も|ゃ)|ワシ|おいら|オイラ|拙者|俺様')

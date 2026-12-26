@@ -8,9 +8,9 @@ import csv, os, re, sys, collections
 from spylls.hunspell import Dictionary
 
 J = sys.argv[1]
-CSV = {'Y5': 'C:/Mods/yakuza5/entrega_en_curso/Herramientas para traduccion/trabajo/textos.csv',
-       'Y6': 'C:/Mods/yakuza6/entrega_v1.0.5/Herramientas para traduccion/trabajo/textos.csv'}[J]
-SAL = {'Y5': 'C:/Mods/yakuza5/trabajo/revision_steam_0511', 'Y6': 'C:/Mods/yakuza6/trabajo/revision_steam_0511'}[J]
+CSV = {'Y5': 'E:/Mods/yakuza5/entrega_en_curso/Herramientas para traduccion/trabajo/textos.csv',
+       'Y6': 'E:/Mods/yakuza6/entrega_v1.0.5/Herramientas para traduccion/trabajo/textos.csv'}[J]
+SAL = {'Y5': 'E:/Mods/yakuza5/trabajo/revision_steam_0511', 'Y6': 'E:/Mods/yakuza6/trabajo/revision_steam_0511'}[J]
 d = Dictionary.from_files(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'diccionario_es', 'es'))
 filas = list(csv.DictReader(open(CSV, encoding='utf-8-sig', newline=''), delimiter=';'))
 en = set()

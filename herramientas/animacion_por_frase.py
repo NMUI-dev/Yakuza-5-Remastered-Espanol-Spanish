@@ -9,7 +9,7 @@ import collections, glob, json, os, re, struct, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import genero_dialogos as G, msg_y5, glosario_genero as GG
 
-MSG = r'C:\Mods\yakuza5\trabajo\extraido\wdr_par_en_wdr\wdr_en\msg'
+MSG = r'E:\Mods\yakuza5\trabajo\extraido\wdr_par_en_wdr\wdr_en\msg'
 SAL = os.path.join(GG.T, 'animacion_por_personaje.json')
 
 

@@ -13,7 +13,7 @@ import json, os, re, shutil, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import glosario_genero as GG
 
-DEST = r'C:\Mods\yakuza5\CAPTURAS_GENERO_Y5'
+DEST = r'E:\Mods\yakuza5\CAPTURAS_GENERO_Y5'
 ESP = os.path.join(DEST, 'EN ESPERA')
 SIN_NOMBRE = os.path.join(ESP, 'A FALTA DE NOMBRE')
 SIN_FOTOS = os.path.join(ESP, 'SIN FOTOS')

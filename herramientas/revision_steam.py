@@ -8,7 +8,7 @@ Salida en <proyecto>/trabajo/revision_steam_0511/.
 """
 import csv, json, os, re, sys, collections
 
-RAIZ = r'C:\Mods'
+RAIZ = r'E:\Mods'
 CSV = {'Y5': os.path.join(RAIZ, r'yakuza5\entrega_en_curso\Herramientas para traduccion\trabajo\textos.csv'),
        'Y6': os.path.join(RAIZ, r'yakuza6\entrega_v1.0.5\Herramientas para traduccion\trabajo\textos.csv')}
 SAL = {'Y5': os.path.join(RAIZ, r'yakuza5\trabajo\revision_steam_0511'),

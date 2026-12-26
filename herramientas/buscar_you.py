@@ -7,7 +7,7 @@ No decide nada: la salida trabajo/genero_cine_2711/web_you.json la revisa claude
 """
 import json, os, re, sys, time, urllib.parse, urllib.request
 
-SAL = r'C:\Mods\yakuza5\trabajo\genero_cine_2711\web_you.json'
+SAL = r'E:\Mods\yakuza5\trabajo\genero_cine_2711\web_you.json'
 H = re.compile(r"\b(he|him|his|himself|man|boy|guy|brother|father|son|husband|boyfriend)\b", re.I)
 M = re.compile(r"\b(she|her|hers|herself|woman|girl|lady|sister|mother|daughter|wife|girlfriend|hostess)\b", re.I)
 

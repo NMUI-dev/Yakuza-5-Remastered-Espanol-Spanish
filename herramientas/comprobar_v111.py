@@ -7,7 +7,7 @@
 """
 import hashlib, os, re, subprocess, sys, tempfile, shutil
 
-PARTOOL = r'C:\Mods\yakuza5\entrega_v110\Herramientas para traduccion\programas\ParTool\ParTool.exe'
+PARTOOL = r'E:\Mods\yakuza5\entrega_v110\Herramientas para traduccion\programas\ParTool\ParTool.exe'
 LIMITE = 128
 
 

@@ -8,7 +8,7 @@ Cada ítem: {"id": id del textos.csv, "veces": n, "en", "es", "ctx": ["[quién] 
 """
 import csv, json, os, re, sys, collections
 
-RAIZ = 'C:/Mods'
+RAIZ = 'E:/Mods'
 CSV = {'Y5': f'{RAIZ}/yakuza5/entrega_en_curso/Herramientas para traduccion/trabajo/textos.csv',
        'Y6': f'{RAIZ}/yakuza6/entrega_v1.0.5/Herramientas para traduccion/trabajo/textos.csv'}
 SAL = {'Y5': f'{RAIZ}/yakuza5/trabajo/revision_steam_0511', 'Y6': f'{RAIZ}/yakuza6/trabajo/revision_steam_0511'}

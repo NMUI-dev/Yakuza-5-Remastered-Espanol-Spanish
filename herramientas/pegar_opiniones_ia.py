@@ -7,7 +7,7 @@ su columna. Sin URL no cuenta como prueba (se marca «sin fuente»).
 """
 import json, os, re, sys
 
-T = r'C:\Mods\yakuza5\trabajo\genero_cine_2711'
+T = r'E:\Mods\yakuza5\trabajo\genero_cine_2711'
 SAL = os.path.join(T, 'ia_opiniones.json')
 
 

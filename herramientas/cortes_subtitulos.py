@@ -11,8 +11,8 @@ import os, re, subprocess, sys, tempfile, shutil
 import numpy as np
 from PIL import Image
 
-PARTOOL = r'C:\Mods\yakuza5\entrega_v110\Herramientas para traduccion\programas\ParTool\ParTool.exe'
-FUENTE = r'C:\Mods\yakuza5\trabajo\fuente\add\font_hd_en\gothic_en\sd_hankaku.dds'
+PARTOOL = r'E:\Mods\yakuza5\entrega_v110\Herramientas para traduccion\programas\ParTool\ParTool.exe'
+FUENTE = r'E:\Mods\yakuza5\trabajo\fuente\add\font_hd_en\gothic_en\sd_hankaku.dds'
 a = np.asarray(Image.open(FUENTE).convert('RGBA'))[..., 3]
 ANCHO = {}
 for i in range(256):

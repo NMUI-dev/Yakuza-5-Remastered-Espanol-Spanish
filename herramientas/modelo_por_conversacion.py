@@ -13,7 +13,7 @@ Sexo por el prefijo del modelo: c_am/c_cm/c_em/c_bm... = hombre (m), c_aw/c_cw/c
 """
 import json, os, re, struct
 
-RAIZ = r'C:\Mods\yakuza5'
+RAIZ = r'E:\Mods\yakuza5'
 WDR = os.path.join(RAIZ, r'trabajo\extraido\wdr_par_en_wdr\wdr_en')
 SAL = os.path.join(RAIZ, r'trabajo\genero_cine_2711\modelos_conversacion.json')
 

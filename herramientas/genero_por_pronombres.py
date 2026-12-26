@@ -7,7 +7,7 @@ Se da por bueno solo con 3 votos o más y al menos el 85 % hacia un lado; si no,
 """
 import json, re, collections
 
-TEXTOS = r'C:\Mods\yakuza5\trabajo\textos_en.jsonl'
+TEXTOS = r'E:\Mods\yakuza5\trabajo\textos_en.jsonl'
 HE = {'he', 'him', 'his', 'himself', "he's", "he'd", "he'll"}
 SHE = {'she', 'her', 'hers', 'herself', "she's", "she'd", "she'll"}
 

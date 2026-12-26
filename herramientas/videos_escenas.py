@@ -13,8 +13,8 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import glosario_genero as GG
 
 T = GG.T
-HT = r'C:\Mods\yakuza5\entrega_en_curso\Herramientas para traduccion\herramienta_traduccion.py'
-SUB = r'C:\Mods\yakuza5\trabajo\extraido\bootpar_boot_en\boot_en\substory.bin'
+HT = r'E:\Mods\yakuza5\entrega_en_curso\Herramientas para traduccion\herramienta_traduccion.py'
+SUB = r'E:\Mods\yakuza5\trabajo\extraido\bootpar_boot_en\boot_en\substory.bin'
 CACHE = os.path.join(T, 'youtube_cache.json')
 PROTA_LETRA = {'a': 'Kiryu', 'b': 'Saejima', 'c': 'Haruka', 'd': 'Akiyama', 'e': 'Shinada'}
 CIUDAD_PROTA = {'Nagasugai': 'Kiryu', 'Tsukimino': 'Saejima', 'Sotenbori': 'Haruka/Akiyama', 'Kineicho': 'Shinada', 'Kamurocho': 'final'}

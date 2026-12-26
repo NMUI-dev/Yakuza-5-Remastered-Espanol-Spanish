@@ -5,8 +5,8 @@ import csv, json, os, re, sys
 from spylls.hunspell import Dictionary
 sys.stdout.reconfigure(encoding='utf-8')
 J = sys.argv[1]
-CSV = {'Y5': 'C:/Mods/yakuza5/entrega_en_curso/Herramientas para traduccion/trabajo/textos.csv',
-       'Y6': 'C:/Mods/yakuza6/entrega_v1.0.5/Herramientas para traduccion/trabajo/textos.csv'}[J]
+CSV = {'Y5': 'E:/Mods/yakuza5/entrega_en_curso/Herramientas para traduccion/trabajo/textos.csv',
+       'Y6': 'E:/Mods/yakuza6/entrega_v1.0.5/Herramientas para traduccion/trabajo/textos.csv'}[J]
 D = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'diccionario_es')
 es_d, en_d = Dictionary.from_files(D + '/es'), Dictionary.from_files(D + '/en')
 corr = json.load(open(sys.argv[2], encoding='utf-8')) if len(sys.argv) > 2 else {}

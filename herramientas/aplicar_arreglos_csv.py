@@ -7,8 +7,8 @@ la copia textos.csv.antes_<nombre del json>. Se niega si una fila no tiene el te
 """
 import csv, io, json, os, re, shutil, sys
 
-CSV = r'C:\Mods\yakuza5\entrega_en_curso\Herramientas para traduccion\trabajo\textos.csv'
-D = r'C:\Mods\yakuza5\trabajo\genero_cine_2711'
+CSV = r'E:\Mods\yakuza5\entrega_en_curso\Herramientas para traduccion\trabajo\textos.csv'
+D = r'E:\Mods\yakuza5\trabajo\genero_cine_2711'
 
 
 def main(nombre, probar):

@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 """(claude1, 27-11-2026) GLOSARIO DE GÉNERO EDITABLE del Yakuza 5 (pedido del usuario: «dame un glosario editable… así yo
 abro y reviso cada PJ y dejamos claro si es hombre o mujer… con la foto del PJ»).
-  python glosario_genero.py            -> C:\\Mods\\yakuza5\\GLOSARIO_GENERO_Y5.xlsx (lo crea o lo ACTUALIZA)
+  python glosario_genero.py            -> E:\\Mods\\yakuza5\\GLOSARIO_GENERO_Y5.xlsx (lo crea o lo ACTUALIZA)
 Al actualizar CONSERVA lo que el usuario escribió (columnas GÉNERO, ¿CONFIRMADO? y NOTAS). Una fila por personaje que
 dice o recibe alguna frase con género en los diálogos, más los que tienen foto del juego.
 Columnas: nombre (inglés, como sale en el juego), nombre japonés, GÉNERO (H/M/?, editable), ¿CONFIRMADO? (Sí/No, editable),
@@ -11,7 +11,7 @@ Uso en las herramientas: leer() -> {nombre: (género, confirmado, fuente)}.
 import collections, io, json, os, re, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 
-RAIZ = r'C:\Mods\yakuza5'
+RAIZ = r'E:\Mods\yakuza5'
 XLSX = os.path.join(RAIZ, 'GLOSARIO_GENERO_Y5.xlsx')   # el del USUARIO: solo lo que falta confirmar
 XLSX_CONF = os.path.join(RAIZ, 'GLOSARIO_GENERO_Y5_CONFIRMADOS.xlsx')   # (27-11) lo ya confirmado (por él o automático)
 
@@ -21,7 +21,7 @@ def hojas(data_only=True):
     import openpyxl
     return [openpyxl.load_workbook(r, data_only=data_only).active for r in (XLSX, XLSX_CONF) if os.path.exists(r)]
 T = os.path.join(RAIZ, 'trabajo', 'genero_cine_2711')
-FOTOS = r'C:\Mods\NOTAS_AGENTES\COMUN\TRADUCCIONES\fotos_personajes\yakuza5'
+FOTOS = r'E:\Mods\NOTAS_AGENTES\COMUN\TRADUCCIONES\fotos_personajes\yakuza5'
 # foto -> nombre como sale en el juego (los archivos los nombró claude2 el 05-11; ver YAKUZA_PERSONAJES_Y_GENERO.md)
 FOTO_DE = {'paku': 'Park', 'milk': 'Milky', 'ooshima': 'Oshima', 'kousaka': 'Kosaka', 'anfitriona_sion': 'Shion',
            'anfitriona_hinata': 'Hinata', 'anfitriona_honoka': 'Honoka', 'anfitriona_kaguya': 'Kaguya',
@@ -32,7 +32,7 @@ COLS = ['Nombre interno del juego (inglés)', 'Nombre EN ESPAÑOL en el juego (y
         'Propuesta: de dónde sale', 'Foto del juego', 'Veces que habla', 'Frases con género (dice / le dicen)',
         'Pruebas del texto inglés (he / she)', 'Ejemplo de lo que dice (inglés || español)', 'NOTAS (tuyas)',
         'Pruebas del japonés (la frase original y qué la delata)', 'PARA DECIDIR: sus frases con lo de antes, en versión HOMBRE y MUJER']
-KEITAI = r'C:\Mods\yakuza5\trabajo\extraido\pausepar_pause_en\picture\keitai'   # retratos de la agenda del móvil
+KEITAI = r'E:\Mods\yakuza5\trabajo\extraido\pausepar_pause_en\picture\keitai'   # retratos de la agenda del móvil
 KEITAI_DE = {'hirakawa': 'Hirakawa', 'ayako': 'Ayako', 'asuka': 'Asuka', 'master': 'Master'}
 SIGNIF = {'俺': '«ore» = yo (hombre)', 'オレ': '«ore» = yo (hombre)', 'おれ': '«ore» = yo (hombre)', '僕': '«boku» = yo (hombre, chico)',
           'ボク': '«boku» = yo (hombre)', 'ぼく': '«boku» = yo (hombre)', 'わし': '«washi» = yo (hombre mayor)', 'ワシ': '«washi» = yo (hombre mayor)',

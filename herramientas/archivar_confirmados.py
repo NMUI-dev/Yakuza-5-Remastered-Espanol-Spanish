@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 r"""(claude1, 28-11-2026) Pedido del usuario: a los personajes ya CONFIRMADOS, ponerles la foto que él vio, como
 referencia («así sabes a qué me refiero»). Las capturas de los confirmados NO se borran: se guardan en
-C:\Mods\yakuza5\CAPTURAS_CONFIRMADAS_Y5\<nombre> (si la carpeta ya se borró, se rehacen desde los fotogramas del vídeo:
+E:\Mods\yakuza5\CAPTURAS_CONFIRMADAS_Y5\<nombre> (si la carpeta ya se borró, se rehacen desde los fotogramas del vídeo:
 segundo / 2 + 1 = número de fotograma en trabajo/videos_tmp/<vídeo>/f). glosario_genero.py pone la 1.ª en la columna F
 del glosario de claude1.
   python -X utf8 archivar_confirmados.py
@@ -11,9 +11,9 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import glosario_genero as GG
 
 T = GG.T
-DEST = r'C:\Mods\yakuza5\CAPTURAS_CONFIRMADAS_Y5'
-PEND = r'C:\Mods\yakuza5\CAPTURAS_GENERO_Y5'
-TMP = r'C:\Mods\yakuza5\trabajo\videos_tmp'
+DEST = r'E:\Mods\yakuza5\CAPTURAS_CONFIRMADAS_Y5'
+PEND = r'E:\Mods\yakuza5\CAPTURAS_GENERO_Y5'
+TMP = r'E:\Mods\yakuza5\trabajo\videos_tmp'
 ARCH = os.path.join(T, 'capturas_confirmados.json')
 PASO = 2
 

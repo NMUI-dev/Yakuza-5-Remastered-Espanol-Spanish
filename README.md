@@ -2,13 +2,15 @@
 
 ## Para jugar / To play
 
-**No descargues el código (botón verde «Code»): no trae la traducción lista.** Descarga el zip de la última versión en **[Releases](https://github.com/NMUI-dev/Yakuza-5-Remastered-Espa-ol-Spanish/releases/latest)** (`Yakuza.5.-.Traduccion.al.espanol.v1.0.3.zip`), descomprímelo en una carpeta, haz doble clic en **`INSTALAR o QUITAR.bat`** y escribe `1` (instalar). El instalador encuentra el juego de Steam solo y guarda una copia de los archivos originales para poder quitarla. Lee el `LEEME.txt` del zip.
+**No descargues el código (botón verde «Code»): no trae la traducción lista.** Descarga el zip de la última versión en **[Releases](https://github.com/NMUI-dev/Yakuza-5-Remastered-Espanol-Spanish/releases/latest)** (`Yakuza.5.-.Traduccion.al.espanol.v1.0.11.zip`), descomprímelo en una carpeta, haz doble clic en **`INSTALAR o QUITAR.bat`** y escribe `1` (instalar). El instalador encuentra el juego de Steam solo y guarda una copia de los archivos originales para poder quitarla. Lee el `LEEME.txt` del zip.
 
-*Do not download the source (green «Code» button): it does not contain the ready translation.* Get the zip from **[Releases](https://github.com/NMUI-dev/Yakuza-5-Remastered-Espa-ol-Spanish/releases/latest)**, unzip it into a folder, double-click **`INSTALAR o QUITAR.bat`** and type `1` (install). The installer finds the Steam game by itself and backs up the original files so it can be removed.
+*Do not download the source (green «Code» button): it does not contain the ready translation.* Get the zip from **[Releases](https://github.com/NMUI-dev/Yakuza-5-Remastered-Espanol-Spanish/releases/latest)**, unzip it into a folder, double-click **`INSTALAR o QUITAR.bat`** and type `1` (install). The installer finds the Steam game by itself and backs up the original files so it can be removed.
 
 **¿Quieres corregir esta traducción, pasarla a otro idioma o traducir otro Yakuza?** Usa las **[herramientas y la guía paso a paso](https://github.com/NMUI-dev/Yakuza-5-Herramientas-de-traduccion)**, con todos los `.exe`: dónde guarda texto el juego, las trampas que encontramos y cómo sacar los términos oficiales en español latino de Kiwami, Kiwami 2, Kiwami 3 y Yakuza 0 Director's Cut.
 
-**Para compilarla tú mismo:** guía paso a paso en español en **[COMPILAR.md](COMPILAR.md)**. **`PREPARAR TODO.bat`** descarga de una vez todo lo necesario (Python, ParTool, reARMP, texconv y las fuentes), comprobando cada archivo.
+**Para compilarla tú mismo y jugarla:** guía paso a paso en español en **[COMPILAR.md](COMPILAR.md)**. La forma fácil, que es la que usamos para publicar desde la v1.0.3, son dos `.bat` (**`EXTRAER textos.bat`** y **`APLICAR textos.bat`** de las [herramientas](https://github.com/NMUI-dev/Yakuza-5-Herramientas-de-traduccion)): rehacen los archivos del juego desde la traducción y salen con el mismo contenido que los del zip publicado (comprobado el 25-12-2026).
+
+**Género:** cuántos problemas de género se corrigieron en cada versión (cifras exactas), qué se revisó, qué se pasó y qué tener en cuenta: **[GENERO_POR_VERSION.md](GENERO_POR_VERSION.md)**.
 
 The rest of this page is the source code, for people who want to rebuild or check the mod.
 
@@ -77,7 +79,7 @@ trabajo/datos/traducciones.json   all translations, used by herramientas/paginas
 
 ## How to build
 
-Clone the repository to `C:\Mods\yakuza5` (several scripts have that working folder hard-coded) and run everything
+Clone the repository to `E:\Mods\yakuza5` (several scripts have that working folder hard-coded) and run everything
 from there in Git Bash. The game's `main/data` folder is read from the environment variable `Y5_JUEGO`
 (e.g. `export Y5_JUEGO="C:/Program Files (x86)/Steam/steamapps/common/Yakuza 5/main/data"`). The game must be the **original** (uninstall the translation first:
 `aplicar.py` refuses to run if it finds it installed).
@@ -174,9 +176,11 @@ The game files since v1.0.3 are built with the [translation tools](https://githu
 Reports from Facebook and Steam. Each line of a .msg stores who says it (function type 2 / sub 7, bytes 8-9 = index
 in the name table), so every Spanish word that changes with gender ("estoy seguro/segura") was checked against the
 speaker or listener (3D model of the scene, F_/M_ line animation, Japanese, the user's glossary with photos).
-219 fixes: 13 in cutscenes, 131 in conversations, 5 speaker names per scene, 16 cutscene subtitles split in two lines,
-2 images (Watase), 52 lines made gender-neutral for characters the game never sexes (user rule), plus the one
-subtitle the game cut at 128 bytes. Data and notes: trabajo/revision_v1011; tools: herramientas/genero_dialogos.py,
+219 fixes (counted by herramientas/contar_genero.py): 149 lines where a character had the wrong sex (131 in
+conversations, 11 cutscene subtitles, 4 speaker names per scene, 3 more), 49 lines made gender-neutral for characters
+the game never sexes (user rule), and 21 that are not about gender (16 cutscene subtitles split in two lines, the
+subtitle the game cut at 128 bytes in its two versions, the 2 Watase images, and the surname Date translated as
+"Fecha"). Gender fixes in every version: GENERO_POR_VERSION.md. Data and notes: trabajo/revision_v1011; tools: herramientas/genero_dialogos.py,
 aplicar_arreglos_csv.py, neutras_pendientes.py, comprobar_v111.py.
 
 ### 12. v1.0.10: menus checked in game

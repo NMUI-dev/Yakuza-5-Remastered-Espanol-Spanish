@@ -7,9 +7,9 @@ puntos suspensivos, saltos de línea, etiquetas <...> y largo relativo.
 import csv, os, re, sys
 sys.stdout.reconfigure(encoding='utf-8')
 J = sys.argv[1]
-CSV = {'Y5': 'C:/Mods/yakuza5/entrega_en_curso/Herramientas para traduccion/trabajo/textos.csv',
-       'Y6': 'C:/Mods/yakuza6/entrega_v1.0.5/Herramientas para traduccion/trabajo/textos.csv'}[J]
-SAL = {'Y5': 'C:/Mods/yakuza5/trabajo/revision_steam_0511', 'Y6': 'C:/Mods/yakuza6/trabajo/revision_steam_0511'}[J]
+CSV = {'Y5': 'E:/Mods/yakuza5/entrega_en_curso/Herramientas para traduccion/trabajo/textos.csv',
+       'Y6': 'E:/Mods/yakuza6/entrega_v1.0.5/Herramientas para traduccion/trabajo/textos.csv'}[J]
+SAL = {'Y5': 'E:/Mods/yakuza5/trabajo/revision_steam_0511', 'Y6': 'E:/Mods/yakuza6/trabajo/revision_steam_0511'}[J]
 F = [r for r in csv.DictReader(open(CSV, encoding='utf-8-sig', newline=''), delimiter=';')]
 COMUNES = set('I The You What Oh Well Yeah Okay Hey But So And Huh No Yes Hmm Ah Uh Then This That It Now Sorry Thank Thanks Wait'.split())
 

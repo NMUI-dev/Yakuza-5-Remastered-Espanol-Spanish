@@ -8,7 +8,7 @@ Claves: GEMINI_API_KEY / OPENROUTER_API_KEY del entorno (nunca en archivos).
 """
 import json, os, re, sys, time, urllib.request
 
-SAL = r'C:\Mods\yakuza5\trabajo\modelos_ia'
+SAL = r'E:\Mods\yakuza5\trabajo\modelos_ia'
 CONTEXTO = '''Juego: YAKUZA 5 REMASTERED para PC (Steam, motor viejo de RGG, datos big endian, archivos .par con compresión SLLZ).
 Lo que ya sabemos (comprobado en los archivos):
 - data/chara_common/info.bin: lista de modelos de personaje (registros de 32 bytes, nombre ASCII tipo c_am_..., c_aw_...,

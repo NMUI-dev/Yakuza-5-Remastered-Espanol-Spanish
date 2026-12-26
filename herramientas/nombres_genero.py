@@ -10,7 +10,7 @@ import csv, json, os, re, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import glosario_genero as GG
 
-CSV = r'C:\Mods\yakuza5\entrega_en_curso\Herramientas para traduccion\trabajo\textos.csv'
+CSV = r'E:\Mods\yakuza5\entrega_en_curso\Herramientas para traduccion\trabajo\textos.csv'
 MASC = re.compile(r'(?i)\b(el|un|del)\b|(?:o|os|or|ores|ero|eros|ano|ito|ón|ín)$')
 FEM = re.compile(r'(?i)\b(la|una)\b|(?:a|as|ora|oras|era|eras|ana|ita|ona|ina|esa|isa|triz)$')
 NEUTRO_FINAL = ('ante', 'ente', 'ista', 'e', 'al', 'il', 'ar', 'ez', 'z', 'l')

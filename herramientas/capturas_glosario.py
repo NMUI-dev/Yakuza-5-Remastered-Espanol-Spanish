@@ -3,7 +3,7 @@ r"""(claude1, 28-11-2026) Pedido del usuario: por cada personaje sin confirmar d
 capturas del momento de su diálogo (sacadas de vídeos de YouTube), y en el glosario «Personaje de la carpeta NNN».
 Las capturas solo se guardan si en pantalla sale una frase de SU conversación (OCR + parecido >= 80): seguro de esa escena.
 Prefiere las frases que dice él/ella (en pantalla sale su nombre y casi siempre su cara).
-  python -X utf8 capturas_glosario.py  -> C:\Mods\yakuza5\CAPTURAS_GENERO_Y5\NNN\ + trabajo/genero_cine_2711/capturas.json
+  python -X utf8 capturas_glosario.py  -> E:\Mods\yakuza5\CAPTURAS_GENERO_Y5\NNN\ + trabajo/genero_cine_2711/capturas.json
 """
 import collections, glob, json, os, re, shutil, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -11,8 +11,8 @@ import glosario_genero as GG, genero_dialogos as G, msg_y5
 from capturas_video import buscar_en_video, TMP, Aparcado
 
 T = GG.T
-DEST = r'C:\Mods\yakuza5\CAPTURAS_GENERO_Y5'
-MSG = r'C:\Mods\yakuza5\trabajo\extraido\wdr_par_en_wdr\wdr_en\msg'
+DEST = r'E:\Mods\yakuza5\CAPTURAS_GENERO_Y5'
+MSG = r'E:\Mods\yakuza5\trabajo\extraido\wdr_par_en_wdr\wdr_en\msg'
 SAL = os.path.join(T, 'capturas.json')
 NUM = os.path.join(T, 'carpetas.json')   # número fijo de carpeta por personaje
 MAX_DURA = 4 * 3600

@@ -10,10 +10,10 @@ vuelve a lanzar. Solo al terminar TODO borra los vídeos bajados (deja el texto 
 """
 import glob, json, os, re, shutil, subprocess, sys, time
 H = os.path.dirname(os.path.abspath(__file__))
-LOG = r'C:\Mods\yakuza5\trabajo\capturas_log.txt'
-TMP = r'C:\Mods\yakuza5\trabajo\videos_tmp'
-DEST = r'C:\Mods\yakuza5\CAPTURAS_GENERO_Y5'
-LOCK = r'C:\Mods\yakuza5\.~lock.GLOSARIO_GENERO_Y5.xlsx#'
+LOG = r'E:\Mods\yakuza5\trabajo\capturas_log.txt'
+TMP = r'E:\Mods\yakuza5\trabajo\videos_tmp'
+DEST = r'E:\Mods\yakuza5\CAPTURAS_GENERO_Y5'
+LOCK = r'E:\Mods\yakuza5\.~lock.GLOSARIO_GENERO_Y5.xlsx#'
 ENV = dict(os.environ, PYTHONIOENCODING='utf-8')
 
 

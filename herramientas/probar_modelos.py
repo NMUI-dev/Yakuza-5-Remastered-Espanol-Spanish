@@ -2,7 +2,7 @@
 """(claude1, 27-11-2026) Comprobación de modelo_por_conversacion.py con casos sabidos. Sale 1 si alguno falla.
   python -X utf8 herramientas/probar_modelos.py   (antes: python -X utf8 herramientas/modelo_por_conversacion.py)"""
 import json, os, sys
-D = json.load(open(r'C:\Mods\yakuza5\trabajo\genero_cine_2711\modelos_conversacion.json', encoding='utf-8'))
+D = json.load(open(r'E:\Mods\yakuza5\trabajo\genero_cine_2711\modelos_conversacion.json', encoding='utf-8'))
 CASOS = [  # (conversación, modelo que TIENE que salir, modelo que NO puede salir)
     ('uid00340001', 'c_aw_cb02_kaguya', None),            # Kaguya, club de Sapporo
     ('uid0134000c', 'c_aw_cb02_kaguya', None),            # Saejima con Kaguya (por la cita a 00340001)

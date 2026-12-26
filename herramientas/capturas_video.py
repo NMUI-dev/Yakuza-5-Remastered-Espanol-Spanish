@@ -7,7 +7,7 @@ Solo se guarda una captura si en pantalla está una frase de la conversación: a
 """
 import asyncio, glob, json, os, re, shutil, subprocess, sys, tempfile
 FFMPEG = r'D:\ffmpeg\bin\ffmpeg.exe'
-TMP = os.path.join(r'C:\Mods\yakuza5\trabajo', 'videos_tmp')
+TMP = os.path.join(r'E:\Mods\yakuza5\trabajo', 'videos_tmp')
 PASO = 2
 
 

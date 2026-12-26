@@ -4,7 +4,7 @@ correcciones») a partir de los .json de arreglos de trabajo/genero_cine_2711 (f
   python correcciones_md.py   -> yakuza5/trabajo/genero_cine_2711/CORRECCIONES_EN_CURSO.md
 """
 import json, os, datetime
-D = r'C:\Mods\yakuza5\trabajo\genero_cine_2711'
+D = r'E:\Mods\yakuza5\trabajo\genero_cine_2711'
 PARTES = [('arreglos_escenas.json', 'Subtítulos de escena (cinemáticas)', 'aplicado en entrega_en_curso'),
           ('arreglos_dialogos.json', 'Diálogos (conversaciones)', 'aplicado en entrega_en_curso el 29-11'),
           ('arreglos_nombres.json', 'Nombres de quien habla (según su sexo y por escena)', 'aplicado en entrega_en_curso el 29-11'),

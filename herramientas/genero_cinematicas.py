@@ -8,7 +8,7 @@ Busca las frases donde quien habla se describe a sí mismo con una palabra que l
 """
 import json, os, re, subprocess, sys, tempfile, shutil, collections
 
-PARTOOL = r'C:\Mods\yakuza5\entrega_v110\Herramientas para traduccion\programas\ParTool\ParTool.exe'
+PARTOOL = r'E:\Mods\yakuza5\entrega_v110\Herramientas para traduccion\programas\ParTool\ParTool.exe'
 FPS = 30000 / 1001   # los tiempos de los subtítulos van en fotogramas (comprobado con el vídeo a1010.usm, 27-11)
 
 # verbos en PRIMERA persona (yo / nosotros) que van con un adjetivo o participio que concuerda con quien habla
